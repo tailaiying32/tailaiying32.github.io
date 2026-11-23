@@ -3,6 +3,8 @@ robots.txt
 images/
 # sitemap.xml
 
+unpublished/
+
 # Jekyll
 _site/
 .sass-cache/
